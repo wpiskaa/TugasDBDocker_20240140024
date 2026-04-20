@@ -17,13 +17,13 @@ Berisi dokumentasi aktivitas di Docker Desktop setelah melakukan push image prib
 ### 2. Website Pribadi (Run via Docker)
 Dokumentasi fungsionalitas website yang dijalankan menggunakan kontainer Docker.
 
-- **Halaman Login**:
-  ![Login Website Sendiri](screenshots/self-login.png)
-- **Halaman Home**:
+- **Halaman Form (Kosong)**:
+  ![Form Kosong Website Sendiri](screenshots/self-form-empty.png)
+- **Halaman Home (Data Awal)**:
   ![Home Website Sendiri](screenshots/self-home.png)
-- **Halaman Form**:
-  ![Form Website Sendiri](screenshots/self-form.png)
-- **Halaman Home (Setelah Input)**:
+- **Halaman Form (Proses Input)**:
+  ![Form Input Website Sendiri](screenshots/self-form-input.png)
+- **Halaman Home (Setelah Input Berhasil)**:
   ![Home After Input Website Sendiri](screenshots/self-home-after.png)
 
 ---
@@ -31,13 +31,13 @@ Dokumentasi fungsionalitas website yang dijalankan menggunakan kontainer Docker.
 ### 3. Website Teman (Run via Docker)
 Dokumentasi fungsionalitas website milik teman yang berhasil di-pull dan dijalankan secara lokal.
 
-- **Halaman Login**:
-  ![Login Website Teman](screenshots/friend-login.png)
-- **Halaman Home**:
+- **Halaman Form (Kosong)**:
+  ![Form Kosong Website Teman](screenshots/friend-form-empty.png)
+- **Halaman Home (Data Awal)**:
   ![Home Website Teman](screenshots/friend-home.png)
-- **Halaman Form**:
-  ![Form Website Teman](screenshots/friend-form.png)
-- **Halaman Home (Setelah Input)**:
+- **Halaman Form (Proses Input)**:
+  ![Form Input Website Teman](screenshots/friend-form-input.png)
+- **Halaman Home (Setelah Input Berhasil)**:
   ![Home After Input Website Teman](screenshots/friend-home-after.png)
 
 ---
